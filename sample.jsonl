@@ -1,0 +1,100 @@
+{"tariff_code": "0101.21.00", "hs4": "0101", "statistical_code": "21", "chapter": "01", "description": "-- Pure-bred breeding animals", "unit": "No", "rate": "Free"}
+{"tariff_code": "0101.29.00", "hs4": "0101", "statistical_code": "23", "chapter": "01", "description": "-- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0101.30.00", "hs4": "0101", "statistical_code": "26", "chapter": "01", "description": "- Asses", "unit": "No", "rate": "Free"}
+{"tariff_code": "0101.90.00", "hs4": "0101", "statistical_code": "27", "chapter": "01", "description": "- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0102.21.00", "hs4": "0102", "statistical_code": "01", "chapter": "01", "description": "-- Pure-bred breeding animals", "unit": "No", "rate": "Free"}
+{"tariff_code": "0102.29.00", "hs4": "0102", "statistical_code": "03", "chapter": "01", "description": "-- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0102.31.00", "hs4": "0102", "statistical_code": "31", "chapter": "01", "description": "-- Pure-bred breeding animals", "unit": "No", "rate": "Free"}
+{"tariff_code": "0102.39.00", "hs4": "0102", "statistical_code": "33", "chapter": "01", "description": "-- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0102.90.00", "hs4": "0102", "statistical_code": "35", "chapter": "01", "description": "- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0103.10.00", "hs4": "0103", "statistical_code": "07", "chapter": "01", "description": "- Pure-bred breeding animals", "unit": "No", "rate": "Free"}
+{"tariff_code": "0103.91.00", "hs4": "0103", "statistical_code": "08", "chapter": "01", "description": "-- Weighing less than 50 kg", "unit": "No", "rate": "Free"}
+{"tariff_code": "0103.92.00", "hs4": "0103", "statistical_code": "09", "chapter": "01", "description": "-- Weighing 50 kg or more", "unit": "No", "rate": "Free"}
+{"tariff_code": "0104.10.00", "hs4": "0104", "statistical_code": "10", "chapter": "01", "description": "- Sheep", "unit": "No", "rate": "Free"}
+{"tariff_code": "0104.20.00", "hs4": "0104", "statistical_code": "11", "chapter": "01", "description": "- Goats", "unit": "No", "rate": "Free"}
+{"tariff_code": "0105.11.00", "hs4": "0105", "statistical_code": "12", "chapter": "01", "description": "-- Fowls of the species \r\n               Gallus domesticus", "unit": "No", "rate": "Free"}
+{"tariff_code": "0105.12.00", "hs4": "0105", "statistical_code": "17", "chapter": "01", "description": "-- Turkeys", "unit": "No", "rate": "Free"}
+{"tariff_code": "0105.13.00", "hs4": "0105", "statistical_code": "13", "chapter": "01", "description": "-- Ducks", "unit": "No", "rate": "Free"}
+{"tariff_code": "0105.14.00", "hs4": "0105", "statistical_code": "16", "chapter": "01", "description": "-- Geese", "unit": "No", "rate": "Free"}
+{"tariff_code": "0105.15.00", "hs4": "0105", "statistical_code": "19", "chapter": "01", "description": "-- Guinea fowls", "unit": "No", "rate": "Free"}
+{"tariff_code": "0105.94.00", "hs4": "0105", "statistical_code": "39", "chapter": "01", "description": "-- Fowls of the species \r\n               Gallus domesticus", "unit": "No", "rate": "Free"}
+{"tariff_code": "0105.99.00", "hs4": "0105", "statistical_code": "15", "chapter": "01", "description": "-- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.11.00", "hs4": "0106", "statistical_code": "40", "chapter": "01", "description": "-- Primates", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.12.00", "hs4": "0106", "statistical_code": "43", "chapter": "01", "description": "-- Whales, dolphins and porpoises (mammals of the order \r\n               Cetacea); manatees and dugongs (mammals of the order \r\n               Sirenia); seals, sea lions and walruses (mammals of the suborder \r\n               Pinnipedia)", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.13.00", "hs4": "0106", "statistical_code": "44", "chapter": "01", "description": "-- Camels and other camelids (Camelidae)", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.14.00", "hs4": "0106", "statistical_code": "46", "chapter": "01", "description": "-- Rabbits and hares", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.19.00", "hs4": "0106", "statistical_code": "48", "chapter": "01", "description": "-- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.20.00", "hs4": "0106", "statistical_code": "50", "chapter": "01", "description": "- Reptiles (including snakes and turtles)", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.31.00", "hs4": "0106", "statistical_code": "60", "chapter": "01", "description": "-- Birds of prey", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.32.00", "hs4": "0106", "statistical_code": "62", "chapter": "01", "description": "-- Psittaciformes (including parrots, parakeets, macaws and cockatoos)", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.33.00", "hs4": "0106", "statistical_code": "01", "chapter": "01", "description": "-- Ostriches; emus (Dromaius novaehollandiae)", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.39.00", "hs4": "0106", "statistical_code": "05", "chapter": "01", "description": "-- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.41.00", "hs4": "0106", "statistical_code": "06", "chapter": "01", "description": "-- Bees", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.49.00", "hs4": "0106", "statistical_code": "10", "chapter": "01", "description": "-- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0106.90.00", "hs4": "0106", "statistical_code": "50", "chapter": "01", "description": "- Other", "unit": "No", "rate": "Free"}
+{"tariff_code": "0201.10.00", "hs4": "0201", "statistical_code": "01", "chapter": "02", "description": "- Carcasses and half-carcasses", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0201.20.00", "hs4": "0201", "statistical_code": "02", "chapter": "02", "description": "- Other cuts with bone in", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0201.30.00", "hs4": "0201", "statistical_code": "03", "chapter": "02", "description": "- Boneless", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0202.10.00", "hs4": "0202", "statistical_code": "04", "chapter": "02", "description": "- Carcasses and half-carcasses", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0202.20.00", "hs4": "0202", "statistical_code": "05", "chapter": "02", "description": "- Other cuts with bone in", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0202.30.00", "hs4": "0202", "statistical_code": "06", "chapter": "02", "description": "- Boneless", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0203.11.00", "hs4": "0203", "statistical_code": "07", "chapter": "02", "description": "-- Carcasses and half-carcasses", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0203.12.00", "hs4": "0203", "statistical_code": "08", "chapter": "02", "description": "-- Hams, shoulders and cuts thereof, with bone in", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0203.19.00", "hs4": "0203", "statistical_code": "09", "chapter": "02", "description": "-- Other", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0203.21.00", "hs4": "0203", "statistical_code": "10", "chapter": "02", "description": "-- Carcasses and half-carcasses", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0203.22.00", "hs4": "0203", "statistical_code": "11", "chapter": "02", "description": "-- Hams, shoulders and cuts thereof, with bone in", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0203.29.00", "hs4": "0203", "statistical_code": null, "chapter": "02", "description": "-- Other", "unit": null, "rate": "Free"}
+{"tariff_code": "0204.10.00", "hs4": "0204", "statistical_code": "13", "chapter": "02", "description": "- Carcasses and half-carcasses of lamb, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.21.00", "hs4": "0204", "statistical_code": "14", "chapter": "02", "description": "-- Carcasses and half-carcasses", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.22.00", "hs4": "0204", "statistical_code": "15", "chapter": "02", "description": "-- Other cuts with bone in", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.23.00", "hs4": "0204", "statistical_code": "16", "chapter": "02", "description": "-- Boneless", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.30.00", "hs4": "0204", "statistical_code": "17", "chapter": "02", "description": "- Carcasses and half-carcasses of lamb, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.41.00", "hs4": "0204", "statistical_code": "18", "chapter": "02", "description": "-- Carcasses and half-carcasses", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.42.00", "hs4": "0204", "statistical_code": "19", "chapter": "02", "description": "-- Other cuts with bone in", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.43.00", "hs4": "0204", "statistical_code": "20", "chapter": "02", "description": "-- Boneless", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0204.50.00", "hs4": "0204", "statistical_code": "21", "chapter": "02", "description": "- Meat of goats", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0205.00.00", "hs4": "0205", "statistical_code": "22", "chapter": "02", "description": "MEAT OF HORSES, ASSES, MULES OR HINNIES, FRESH, CHILLED OR FROZEN", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.10.00", "hs4": "0206", "statistical_code": "23", "chapter": "02", "description": "- Of bovine animals, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.21.00", "hs4": "0206", "statistical_code": "24", "chapter": "02", "description": "-- Tongues", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.22.00", "hs4": "0206", "statistical_code": "25", "chapter": "02", "description": "-- Livers", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.29.00", "hs4": "0206", "statistical_code": "26", "chapter": "02", "description": "-- Other", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.30.00", "hs4": "0206", "statistical_code": "27", "chapter": "02", "description": "- Of swine, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.41.00", "hs4": "0206", "statistical_code": "28", "chapter": "02", "description": "-- Livers", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.49.00", "hs4": "0206", "statistical_code": "29", "chapter": "02", "description": "-- Other", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.80.00", "hs4": "0206", "statistical_code": "30", "chapter": "02", "description": "- Other, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0206.90.00", "hs4": "0206", "statistical_code": "01", "chapter": "02", "description": "- Other, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.11.00", "hs4": "0207", "statistical_code": "21", "chapter": "02", "description": "-- Not cut in pieces, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.12.00", "hs4": "0207", "statistical_code": "22", "chapter": "02", "description": "-- Not cut in pieces, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.13.00", "hs4": "0207", "statistical_code": "23", "chapter": "02", "description": "-- Cuts and offal, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.14.00", "hs4": "0207", "statistical_code": "24", "chapter": "02", "description": "-- Cuts and offal, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.24.00", "hs4": "0207", "statistical_code": "25", "chapter": "02", "description": "-- Not cut in pieces, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.25.00", "hs4": "0207", "statistical_code": "26", "chapter": "02", "description": "-- Not cut in pieces, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.26.00", "hs4": "0207", "statistical_code": "27", "chapter": "02", "description": "-- Cuts and offal, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.27.00", "hs4": "0207", "statistical_code": "28", "chapter": "02", "description": "-- Cuts and offal, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.41.00", "hs4": "0207", "statistical_code": "30", "chapter": "02", "description": "-- Not cut in pieces, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.42.00", "hs4": "0207", "statistical_code": "31", "chapter": "02", "description": "-- Not cut in pieces, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.43.00", "hs4": "0207", "statistical_code": "32", "chapter": "02", "description": "-- Fatty livers, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.44.00", "hs4": "0207", "statistical_code": "33", "chapter": "02", "description": "-- Other, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.45.00", "hs4": "0207", "statistical_code": "34", "chapter": "02", "description": "-- Other, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.51.00", "hs4": "0207", "statistical_code": "35", "chapter": "02", "description": "-- Not cut in pieces, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.52.00", "hs4": "0207", "statistical_code": "36", "chapter": "02", "description": "-- Not cut in pieces, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.53.00", "hs4": "0207", "statistical_code": "37", "chapter": "02", "description": "-- Fatty livers, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.54.00", "hs4": "0207", "statistical_code": "38", "chapter": "02", "description": "-- Other, fresh or chilled", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.55.00", "hs4": "0207", "statistical_code": "39", "chapter": "02", "description": "-- Other, frozen", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0207.60.00", "hs4": "0207", "statistical_code": "40", "chapter": "02", "description": "- Of guinea fowls", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0208.10.00", "hs4": "0208", "statistical_code": "12", "chapter": "02", "description": "- Of rabbits or hares", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0208.30.00", "hs4": "0208", "statistical_code": "22", "chapter": "02", "description": "- Of primates", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0208.40.00", "hs4": "0208", "statistical_code": "14", "chapter": "02", "description": "- Of whales, dolphins and porpoises (mammals of the order \r\n               Cetacea); of manatees and dugongs (mammals of the order \r\n               Sirenia); of seals, sea lions and walruses (mammals of the suborder \r\n               Pinnipedia)", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0208.50.00", "hs4": "0208", "statistical_code": "27", "chapter": "02", "description": "- Of reptiles (including snakes and turtles)", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0208.60.00", "hs4": "0208", "statistical_code": "16", "chapter": "02", "description": "- Of camels and other camelids (Camelidae)", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0208.90.00", "hs4": "0208", "statistical_code": "92", "chapter": "02", "description": "- Other", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0209.10.00", "hs4": "0209", "statistical_code": "10", "chapter": "02", "description": "- Of pigs", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0209.90.00", "hs4": "0209", "statistical_code": "12", "chapter": "02", "description": "- Other", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.11.00", "hs4": "0210", "statistical_code": "16", "chapter": "02", "description": "-- Hams, shoulders and cuts thereof, with bone in", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.12.00", "hs4": "0210", "statistical_code": "17", "chapter": "02", "description": "-- Bellies (streaky) and cuts thereof", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.19.00", "hs4": "0210", "statistical_code": "18", "chapter": "02", "description": "-- Other", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.20.00", "hs4": "0210", "statistical_code": "19", "chapter": "02", "description": "- Meat of bovine animals", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.91.00", "hs4": "0210", "statistical_code": "34", "chapter": "02", "description": "-- Of primates", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.92.00", "hs4": "0210", "statistical_code": "37", "chapter": "02", "description": "-- Of whales, dolphins and porpoises (mammals of the order \r\n               Cetacea); of manatees and dugongs (mammals of the order \r\n               Sirenia); of seals, sea lions and walruses (mammals of the suborder \r\n               Pinnipedia)", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.93.00", "hs4": "0210", "statistical_code": "36", "chapter": "02", "description": "-- Of reptiles (including snakes and turtles)", "unit": "kg", "rate": "Free"}
+{"tariff_code": "0210.99.00", "hs4": "0210", "statistical_code": "90", "chapter": "02", "description": "-- Other", "unit": "kg", "rate": "Free"}

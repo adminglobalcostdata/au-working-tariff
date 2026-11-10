@@ -1,0 +1,39 @@
+{
+ "columns": [
+  {
+   "name": "tariff_code",
+   "type": "string",
+   "description": "Tariff code."
+  },
+  {
+   "name": "hs4",
+   "type": "string",
+   "description": "HS heading, derived."
+  },
+  {
+   "name": "statistical_code",
+   "type": "string",
+   "description": "Statistical code."
+  },
+  {
+   "name": "chapter",
+   "type": "string",
+   "description": "Chapter."
+  },
+  {
+   "name": "description",
+   "type": "string",
+   "description": "Description."
+  },
+  {
+   "name": "unit",
+   "type": "string",
+   "description": "Unit."
+  },
+  {
+   "name": "rate",
+   "type": "string",
+   "description": "Rate."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+tariff_code,hs4,statistical_code,chapter,description,unit,rate
+0101.21.00,0101,21,01,-- Pure-bred breeding animals,No,Free
+0101.29.00,0101,23,01,-- Other,No,Free
+0101.30.00,0101,26,01,- Asses,No,Free
+0101.90.00,0101,27,01,- Other,No,Free
+0102.21.00,0102,01,01,-- Pure-bred breeding animals,No,Free
+0102.29.00,0102,03,01,-- Other,No,Free
+0102.31.00,0102,31,01,-- Pure-bred breeding animals,No,Free
+0102.39.00,0102,33,01,-- Other,No,Free
+0102.90.00,0102,35,01,- Other,No,Free
+0103.10.00,0103,07,01,- Pure-bred breeding animals,No,Free
+0103.91.00,0103,08,01,-- Weighing less than 50 kg,No,Free
+0103.92.00,0103,09,01,-- Weighing 50 kg or more,No,Free
+0104.10.00,0104,10,01,- Sheep,No,Free
+0104.20.00,0104,11,01,- Goats,No,Free
+0105.11.00,0105,12,01,"-- Fowls of the species 
+               Gallus domesticus",No,Free
+0105.12.00,0105,17,01,-- Turkeys,No,Free
+0105.13.00,0105,13,01,-- Ducks,No,Free
+0105.14.00,0105,16,01,-- Geese,No,Free
+0105.15.00,0105,19,01,-- Guinea fowls,No,Free
+0105.94.00,0105,39,01,"-- Fowls of the species 
+               Gallus domesticus",No,Free
+0105.99.00,0105,15,01,-- Other,No,Free
+0106.11.00,0106,40,01,-- Primates,No,Free
+0106.12.00,0106,43,01,"-- Whales, dolphins and porpoises (mammals of the order 
+               Cetacea); manatees and dugongs (mammals of the order 
+               Sirenia); seals, sea lions and walruses (mammals of the suborder 
+               Pinnipedia)",No,Free
+0106.13.00,0106,44,01,-- Camels and other camelids (Camelidae),No,Free
+0106.14.00,0106,46,01,-- Rabbits and hares,No,Free
+0106.19.00,0106,48,01,-- Other,No,Free
+0106.20.00,0106,50,01,- Reptiles (including snakes and turtles),No,Free
+0106.31.00,0106,60,01,-- Birds of prey,No,Free
+0106.32.00,0106,62,01,"-- Psittaciformes (including parrots, parakeets, macaws and cockatoos)",No,Free
+0106.33.00,0106,01,01,-- Ostriches; emus (Dromaius novaehollandiae),No,Free
+0106.39.00,0106,05,01,-- Other,No,Free
+0106.41.00,0106,06,01,-- Bees,No,Free
+0106.49.00,0106,10,01,-- Other,No,Free
+0106.90.00,0106,50,01,- Other,No,Free
+0201.10.00,0201,01,02,- Carcasses and half-carcasses,kg,Free
+0201.20.00,0201,02,02,- Other cuts with bone in,kg,Free
+0201.30.00,0201,03,02,- Boneless,kg,Free
+0202.10.00,0202,04,02,- Carcasses and half-carcasses,kg,Free
+0202.20.00,0202,05,02,- Other cuts with bone in,kg,Free
+0202.30.00,0202,06,02,- Boneless,kg,Free
+0203.11.00,0203,07,02,-- Carcasses and half-carcasses,kg,Free
+0203.12.00,0203,08,02,"-- Hams, shoulders and cuts thereof, with bone in",kg,Free
+0203.19.00,0203,09,02,-- Other,kg,Free
+0203.21.00,0203,10,02,-- Carcasses and half-carcasses,kg,Free
+0203.22.00,0203,11,02,"-- Hams, shoulders and cuts thereof, with bone in",kg,Free
+0203.29.00,0203,,02,-- Other,,Free
+0204.10.00,0204,13,02,"- Carcasses and half-carcasses of lamb, fresh or chilled",kg,Free
+0204.21.00,0204,14,02,-- Carcasses and half-carcasses,kg,Free
+0204.22.00,0204,15,02,-- Other cuts with bone in,kg,Free
+0204.23.00,0204,16,02,-- Boneless,kg,Free
+0204.30.00,0204,17,02,"- Carcasses and half-carcasses of lamb, frozen",kg,Free
+0204.41.00,0204,18,02,-- Carcasses and half-carcasses,kg,Free
+0204.42.00,0204,19,02,-- Other cuts with bone in,kg,Free
+0204.43.00,0204,20,02,-- Boneless,kg,Free
+0204.50.00,0204,21,02,- Meat of goats,kg,Free
+0205.00.00,0205,22,02,"MEAT OF HORSES, ASSES, MULES OR HINNIES, FRESH, CHILLED OR FROZEN",kg,Free
+0206.10.00,0206,23,02,"- Of bovine animals, fresh or chilled",kg,Free
+0206.21.00,0206,24,02,-- Tongues,kg,Free
+0206.22.00,0206,25,02,-- Livers,kg,Free
+0206.29.00,0206,26,02,-- Other,kg,Free
+0206.30.00,0206,27,02,"- Of swine, fresh or chilled",kg,Free
+0206.41.00,0206,28,02,-- Livers,kg,Free
+0206.49.00,0206,29,02,-- Other,kg,Free
+0206.80.00,0206,30,02,"- Other, fresh or chilled",kg,Free
+0206.90.00,0206,01,02,"- Other, frozen",kg,Free
+0207.11.00,0207,21,02,"-- Not cut in pieces, fresh or chilled",kg,Free
+0207.12.00,0207,22,02,"-- Not cut in pieces, frozen",kg,Free
+0207.13.00,0207,23,02,"-- Cuts and offal, fresh or chilled",kg,Free
+0207.14.00,0207,24,02,"-- Cuts and offal, frozen",kg,Free
+0207.24.00,0207,25,02,"-- Not cut in pieces, fresh or chilled",kg,Free
+0207.25.00,0207,26,02,"-- Not cut in pieces, frozen",kg,Free
+0207.26.00,0207,27,02,"-- Cuts and offal, fresh or chilled",kg,Free
+0207.27.00,0207,28,02,"-- Cuts and offal, frozen",kg,Free
+0207.41.00,0207,30,02,"-- Not cut in pieces, fresh or chilled",kg,Free
+0207.42.00,0207,31,02,"-- Not cut in pieces, frozen",kg,Free
+0207.43.00,0207,32,02,"-- Fatty livers, fresh or chilled",kg,Free
+0207.44.00,0207,33,02,"-- Other, fresh or chilled",kg,Free
+0207.45.00,0207,34,02,"-- Other, frozen",kg,Free
+0207.51.00,0207,35,02,"-- Not cut in pieces, fresh or chilled",kg,Free
+0207.52.00,0207,36,02,"-- Not cut in pieces, frozen",kg,Free
+0207.53.00,0207,37,02,"-- Fatty livers, fresh or chilled",kg,Free
+0207.54.00,0207,38,02,"-- Other, fresh or chilled",kg,Free
+0207.55.00,0207,39,02,"-- Other, frozen",kg,Free
+0207.60.00,0207,40,02,- Of guinea fowls,kg,Free
+0208.10.00,0208,12,02,- Of rabbits or hares,kg,Free
+0208.30.00,0208,22,02,- Of primates,kg,Free
+0208.40.00,0208,14,02,"- Of whales, dolphins and porpoises (mammals of the order 
+               Cetacea); of manatees and dugongs (mammals of the order 
+               Sirenia); of seals, sea lions and walruses (mammals of the suborder 
+               Pinnipedia)",kg,Free
+0208.50.00,0208,27,02,- Of reptiles (including snakes and turtles),kg,Free
+0208.60.00,0208,16,02,- Of camels and other camelids (Camelidae),kg,Free
+0208.90.00,0208,92,02,- Other,kg,Free
+0209.10.00,0209,10,02,- Of pigs,kg,Free
+0209.90.00,0209,12,02,- Other,kg,Free
+0210.11.00,0210,16,02,"-- Hams, shoulders and cuts thereof, with bone in",kg,Free
+0210.12.00,0210,17,02,-- Bellies (streaky) and cuts thereof,kg,Free
+0210.19.00,0210,18,02,-- Other,kg,Free
+0210.20.00,0210,19,02,- Meat of bovine animals,kg,Free
+0210.91.00,0210,34,02,-- Of primates,kg,Free
+0210.92.00,0210,37,02,"-- Of whales, dolphins and porpoises (mammals of the order 
+               Cetacea); of manatees and dugongs (mammals of the order 
+               Sirenia); of seals, sea lions and walruses (mammals of the suborder 
+               Pinnipedia)",kg,Free
+0210.93.00,0210,36,02,-- Of reptiles (including snakes and turtles),kg,Free
+0210.99.00,0210,90,02,-- Other,kg,Free

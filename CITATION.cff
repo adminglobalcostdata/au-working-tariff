@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "Australia Working Tariff - 5,735 codes with duty rates"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 5,735 Australian Customs Tariff (Schedule 3, ABF Working Tariff) codes with rates and units by code or description. Embedded CC BY data, pay per record."
+url: "https://apify.com/phonic_lily/au-working-tariff"
+repository-code: "https://github.com/adminglobalcostdata/au-working-tariff"
+date-released: 2026-11-10
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - working
